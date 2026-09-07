@@ -1,0 +1,17 @@
+# 1. Ignore the fragile Virtual Environment Sandbox folder
+apienv/
+venv/
+ENV/
+
+# 2. Ignore Python compilation cache folders (Compiled Bytecode)
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. Ignore Local Database storage files containing staff profiles
+*.sqlite3
+
+# 4. Ignore local developer operating system configurations
+.DS_Store
+Thumbs.db
+.vscode/
